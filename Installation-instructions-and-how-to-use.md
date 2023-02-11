@@ -48,5 +48,9 @@ If you are asking for a feature go to the above link, enter GitHub Issues and pu
 ## Encountering a security vulnerability 
 If you encounter a security vulnerability report it at https://github.com/Aahan-in-Space/space_facts-module-for-python/security/advisories/new .
 # Contributing
-If you wish to contribute head over to the GitHub repository: https://github.com/Aahan-in-Space/space_facts-module-for-python .
+If you wish to contribute head over to the GitHub repository: https://github.com/Aahan-in-Space/space_facts-module-for-python . 
+# Beta 
+To become a beta user please go to the Beta mode section.
+# Discontinuation
+Please read the discontinuation section for discontinuation practices.
 # Hope you enjoy!!!
