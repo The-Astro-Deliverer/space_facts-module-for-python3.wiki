@@ -43,7 +43,7 @@ So you will need to go to your OS's terminal and enter:
 python -m pip install --upgrade space_facts
 ```
 ## Bugs / feature requests
-If you encounter a bug please go to the GitHub repository: https://github.com/aahan-in-space/space_facts . Go to GitHub Issues and put "Issue - …".
+If you encounter a bug please go to the GitHub repository: https://github.com/aahan-in-space/space_facts-module-for-python3 . Go to GitHub Issues and put "Issue - …".
 If you are asking for a feature go to the above link, enter GitHub Issues and put "Feature - …".
 ## Encountering a security vulnerability 
 If you encounter a security vulnerability report it at https://github.com/Aahan-in-Space/space_facts-module-for-python/security/advisories/new .
