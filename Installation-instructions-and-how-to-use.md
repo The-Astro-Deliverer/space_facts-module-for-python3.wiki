@@ -4,10 +4,9 @@ This module is open-source and not-for-profit.
 It aims to give you space content in built into your python code.
 # How to use
 ## Note - the terminal commands provided apply to Windows. If you are using another OS go to https://docs.python.org/3/installing/index.html?adlt=strict&toWww=1&redig=54D3567F806C4FB5BE403374A1A704F9
-## Note the installation instructions below are for Python directly, support CPython coming soon.
 ## Installation
 So first we'll start with installation.
-You will need an installation of Python 3.5+.
+You will need an installation of Python 3.5+ (inclusive).
 You will also need to make sure you have pip installed.
 To check / install pip, you need to head over to your Python installer.
 Then click modify and check if the box that says pip is ticked.
